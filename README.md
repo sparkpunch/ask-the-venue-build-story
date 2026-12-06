@@ -36,6 +36,9 @@ Ask The Venue answers common questions from a venue's approved information and h
 | Artie | AI coordination |
 | Gus | AI engineering |
 | Rose | AI quality assurance |
+| Dr. Eggbot v2 | Bot design and team optimization |
+
+Dr. Eggbot v2, created by [Lauren (@poteto)](https://x.com/poteto), is part of the current team and helps refine bot roles and operating efficiency.
 
 The approach is to give AI teammates distinct responsibilities, preserve human oversight and use independent checks rather than relying on one agent to evaluate all of its own work.
 
