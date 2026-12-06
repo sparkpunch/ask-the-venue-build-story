@@ -35,7 +35,7 @@ Ask The Venue answers common questions from a venue's approved information and h
 | Eric Mansur | Founder, commercial direction and final decisions |
 | Artie | AI coordination |
 | Gus | AI engineering |
-| Rose | AI quality assurance |
+| Rose | Go-to-market lead: market research, copy, discovery and outreach |
 | Dr. Eggbot v2 | Bot design and team optimization |
 
 Dr. Eggbot v2, created by [Lauren (@poteto)](https://x.com/poteto), is part of the current team and helps refine bot roles and operating efficiency.
